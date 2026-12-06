@@ -1,0 +1,71 @@
+{
+  "expo": {
+    "name": "MyTradez",
+    "slug": "mytradez",
+    "owner": "fluiddesigns",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/04dfefd0-6b90-4c49-9af9-8443e2066c75"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "mytradez",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.mytradez"
+    },
+    "android": {
+      "package": "com.example.mytradez",
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#000000"
+        }
+      ],
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "MyTradez saves a screenshot you choose into the journal on this device.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "MyTradez uses Face ID to unlock the journal on this device."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "04dfefd0-6b90-4c49-9af9-8443e2066c75"
+      }
+    }
+  }
+}

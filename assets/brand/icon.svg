@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#000"/>
+  <g transform="translate(-32 21)" stroke-linejoin="round">
+    <path d="M512 372C430 318 320 312 232 330V650C330 640 440 660 512 700C584 660 694 640 792 650V330C704 312 594 318 512 372Z" fill="none" stroke="#fff" stroke-width="28"/>
+    <path d="M692 430L775 356" stroke="#000" stroke-width="120"/>
+    <polygon points="857,283 821.6,408.3 728.4,303.7" fill="#000" stroke="#000" stroke-width="56"/>
+    <path d="M332 620V430L512 590L805 329M692 430V620" fill="none" stroke="#fff" stroke-width="64" stroke-linejoin="miter" stroke-miterlimit="10"/>
+    <polygon points="857,283 821.6,408.3 728.4,303.7" fill="#fff"/>
+  </g>
+</svg>
